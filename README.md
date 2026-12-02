@@ -131,8 +131,9 @@ Baumeier (February 2025):
 
 The code as submitted for the course is kept on the
 [`course-submission`](../../tree/course-submission) branch, and the report
-describes that version. Afterwards, Olivier reworked it into this version
-using agentic coding; see below.
+describes that version. That is the version written by hand. Afterwards,
+Olivier reworked it into this version using agentic coding, and the list
+below is what changed and why.
 
 ## Changes since the course submission
 
